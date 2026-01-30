@@ -1,0 +1,6 @@
+__pycache__/
+received_images/
+received_processed_images/
+received_raw_events/
+stream_output/
+
